@@ -1,0 +1,1 @@
+window.GIPHY_API_KEY = "sZcVjxVhFmDZL0ZT1EPnUjlUZX8zHgYv";
